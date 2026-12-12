@@ -6,7 +6,6 @@ module Signable
       def initialize
         self.class.base_uri "https://#{Signable.configuration.base_url}/v1"
         self.class.basic_auth Signable.configuration.api_key, ''
-        self.class.default_options[:verify] = false
       end
 
       def all(entry_point, offset, limit)
